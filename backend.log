@@ -1,0 +1,9 @@
+INFO:     127.0.0.1:56741 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65415 - "OPTIONS /api/recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65415 - "POST /api/recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55797 - "POST /api/recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52664 - "OPTIONS /api/recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52664 - "POST /api/recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52612 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55067 - "OPTIONS /api/recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55067 - "POST /api/recommend HTTP/1.1" 200 OK

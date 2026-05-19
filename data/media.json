@@ -1,0 +1,762 @@
+[
+  {
+    "id": "1",
+    "title": "The Great Gatsby",
+    "type": "book",
+    "creator": "F. Scott Fitzgerald",
+    "themes": [
+      "wealth and class",
+      "illusion",
+      "the american dream",
+      "unrequited love"
+    ],
+    "mood": [
+      "nostalgic",
+      "cynical",
+      "glamorous",
+      "tragic"
+    ],
+    "description": "A mysterious millionaire throws extravagant parties in 1920s Long Island while obsessively pursuing a married woman from his past."
+  },
+  {
+    "id": "2",
+    "title": "1984",
+    "type": "book",
+    "creator": "George Orwell",
+    "themes": [
+      "totalitarianism",
+      "surveillance",
+      "truth and rewriting history",
+      "rebellion"
+    ],
+    "mood": [
+      "oppressive",
+      "paranoid",
+      "bleak",
+      "dystopian"
+    ],
+    "description": "A low-ranking bureaucrat in a heavily monitored authoritarian regime secretly dissents and seeks a forbidden romance."
+  },
+  {
+    "id": "3",
+    "title": "Beloved",
+    "type": "book",
+    "creator": "Toni Morrison",
+    "themes": [
+      "legacy of slavery",
+      "motherhood",
+      "grief",
+      "hauntings"
+    ],
+    "mood": [
+      "harrowing",
+      "poetic",
+      "sorrowful",
+      "intense"
+    ],
+    "description": "A formerly enslaved woman is haunted by the physical manifestation of the infant daughter she killed to save from a life of bondage."
+  },
+  {
+    "id": "4",
+    "title": "Dune",
+    "type": "book",
+    "creator": "Frank Herbert",
+    "themes": [
+      "ecology",
+      "imperialism",
+      "prophecy",
+      "survival"
+    ],
+    "mood": [
+      "epic",
+      "philosophical",
+      "arid",
+      "tense"
+    ],
+    "description": "A young nobleman becomes the messianic leader of nomadic desert warriors fighting for control of the universe's most valuable resource."
+  },
+  {
+    "id": "5",
+    "title": "The Bell Jar",
+    "type": "book",
+    "creator": "Sylvia Plath",
+    "themes": [
+      "mental illness",
+      "identity",
+      "societal expectations",
+      "alienation"
+    ],
+    "mood": [
+      "claustrophobic",
+      "introspective",
+      "darkly comic",
+      "despairing"
+    ],
+    "description": "A talented young woman slowly descends into severe depression while navigating a summer internship in 1950s New York City."
+  },
+  {
+    "id": "6",
+    "title": "To Kill a Mockingbird",
+    "type": "book",
+    "creator": "Harper Lee",
+    "themes": [
+      "racial injustice",
+      "loss of innocence",
+      "courage",
+      "empathy"
+    ],
+    "mood": [
+      "earnest",
+      "nostalgic",
+      "solemn",
+      "warm"
+    ],
+    "description": "A young girl in the depression-era South witnesses her lawyer father defend a Black man falsely accused of a terrible crime."
+  },
+  {
+    "id": "7",
+    "title": "The Catcher in the Rye",
+    "type": "book",
+    "creator": "J.D. Salinger",
+    "themes": [
+      "teenage rebellion",
+      "alienation",
+      "grief",
+      "phoniness"
+    ],
+    "mood": [
+      "cynical",
+      "melancholic",
+      "restless",
+      "conversational"
+    ],
+    "description": "A disillusioned teenager wanders around New York City for a few days after being expelled from his prep school."
+  },
+  {
+    "id": "8",
+    "title": "Fahrenheit 451",
+    "type": "book",
+    "creator": "Ray Bradbury",
+    "themes": [
+      "censorship",
+      "technology",
+      "conformity",
+      "knowledge"
+    ],
+    "mood": [
+      "urgent",
+      "dystopian",
+      "feverish",
+      "thought-provoking"
+    ],
+    "description": "In a future society where literature is banned, a fireman tasked with burning books begins to question his life and purpose."
+  },
+  {
+    "id": "9",
+    "title": "The Hobbit",
+    "type": "book",
+    "creator": "J.R.R. Tolkien",
+    "themes": [
+      "adventure",
+      "greed",
+      "bravery",
+      "home"
+    ],
+    "mood": [
+      "whimsical",
+      "epic",
+      "cozy",
+      "mythic"
+    ],
+    "description": "A comfort-loving hobbit is swept into an epic quest by a wizard and a group of dwarves to reclaim a stolen mountain from a dragon."
+  },
+  {
+    "id": "10",
+    "title": "Pride and Prejudice",
+    "type": "book",
+    "creator": "Jane Austen",
+    "themes": [
+      "class",
+      "marriage",
+      "misjudgment",
+      "reputation"
+    ],
+    "mood": [
+      "witty",
+      "romantic",
+      "satirical",
+      "lighthearted"
+    ],
+    "description": "An independent young woman navigates societal pressures and her own hasty judgments when a wealthy, aloof gentleman moves into her neighborhood."
+  },
+  {
+    "id": "11",
+    "title": "Parasite",
+    "type": "film",
+    "creator": "Bong Joon-ho",
+    "themes": [
+      "class conflict",
+      "capitalism",
+      "deception",
+      "social inequality"
+    ],
+    "mood": [
+      "satirical",
+      "tense",
+      "darkly comic",
+      "anxious"
+    ],
+    "description": "A destitute family deceptively infiltrates the household of a wealthy family, leading to disastrous and violent consequences."
+  },
+  {
+    "id": "12",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "type": "film",
+    "creator": "Michel Gondry",
+    "themes": [
+      "memory",
+      "heartbreak",
+      "fate",
+      "imperfect love"
+    ],
+    "mood": [
+      "surreal",
+      "melancholic",
+      "romantic",
+      "bittersweet"
+    ],
+    "description": "After a painful breakup, a couple undergoes a medical procedure to erase each other from their memories."
+  },
+  {
+    "id": "13",
+    "title": "Spirited Away",
+    "type": "film",
+    "creator": "Hayao Miyazaki",
+    "themes": [
+      "coming of age",
+      "environmentalism",
+      "greed",
+      "identity"
+    ],
+    "mood": [
+      "magical",
+      "eerie",
+      "wondrous",
+      "ethereal"
+    ],
+    "description": "A sullen young girl wanders into an abandoned amusement park and gets trapped in a bizarre spirit world where she must work to free her parents."
+  },
+  {
+    "id": "14",
+    "title": "Blade Runner 2049",
+    "type": "film",
+    "creator": "Denis Villeneuve",
+    "themes": [
+      "artificial intelligence",
+      "humanity",
+      "memory",
+      "isolation"
+    ],
+    "mood": [
+      "atmospheric",
+      "somber",
+      "visually stunning",
+      "contemplative"
+    ],
+    "description": "A bioengineered police officer unearths a long-buried secret that has the potential to plunge what is left of society into chaos."
+  },
+  {
+    "id": "15",
+    "title": "Moonlight",
+    "type": "film",
+    "creator": "Barry Jenkins",
+    "themes": [
+      "masculinity",
+      "sexuality",
+      "vulnerability",
+      "identity"
+    ],
+    "mood": [
+      "intimate",
+      "poetic",
+      "tender",
+      "raw"
+    ],
+    "description": "A chronicle of a young Black man growing up in Miami, told across three distinct chapters of his life as he struggles with his identity and sexuality."
+  },
+  {
+    "id": "16",
+    "title": "The Matrix",
+    "type": "film",
+    "creator": "Lana and Lilly Wachowski",
+    "themes": [
+      "reality vs illusion",
+      "control",
+      "free will",
+      "technology"
+    ],
+    "mood": [
+      "mind-bending",
+      "action-packed",
+      "cyberpunk",
+      "rebellious"
+    ],
+    "description": "A computer hacker discovers that the physical world is a simulated reality created by intelligent machines to pacify and subdue the human population."
+  },
+  {
+    "id": "17",
+    "title": "Amélie",
+    "type": "film",
+    "creator": "Jean-Pierre Jeunet",
+    "themes": [
+      "isolation",
+      "joy",
+      "destiny",
+      "altruism"
+    ],
+    "mood": [
+      "quirky",
+      "charming",
+      "whimsical",
+      "uplifting"
+    ],
+    "description": "An innocent and eccentric girl in Paris decides to orchestrate small miracles to improve the lives of the people around her."
+  },
+  {
+    "id": "18",
+    "title": "Mad Max: Fury Road",
+    "type": "film",
+    "creator": "George Miller",
+    "themes": [
+      "survival",
+      "feminism",
+      "environmental collapse",
+      "redemption"
+    ],
+    "mood": [
+      "kinetic",
+      "frenetic",
+      "relentless",
+      "gritty"
+    ],
+    "description": "In a post-apocalyptic wasteland, a drifter and a rebellious warrior embark on a high-speed chase to escape a tyrannical warlord."
+  },
+  {
+    "id": "19",
+    "title": "The Godfather",
+    "type": "film",
+    "creator": "Francis Ford Coppola",
+    "themes": [
+      "power",
+      "family duty",
+      "corruption",
+      "loyalty"
+    ],
+    "mood": [
+      "operatic",
+      "tense",
+      "brooding",
+      "methodical"
+    ],
+    "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant youngest son."
+  },
+  {
+    "id": "20",
+    "title": "Inception",
+    "type": "film",
+    "creator": "Christopher Nolan",
+    "themes": [
+      "subconscious",
+      "grief",
+      "reality",
+      "guilt"
+    ],
+    "mood": [
+      "complex",
+      "thrilling",
+      "cerebral",
+      "propulsive"
+    ],
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO."
+  },
+  {
+    "id": "21",
+    "title": "Fast Car",
+    "type": "song",
+    "creator": "Tracy Chapman",
+    "themes": [
+      "poverty",
+      "escapism",
+      "hope",
+      "cycle of poverty"
+    ],
+    "mood": [
+      "wistful",
+      "earnest",
+      "melancholic",
+      "acoustic"
+    ],
+    "description": "A narrative song about a working-class woman longing to escape her difficult life and break the cycle of generational poverty with her partner."
+  },
+  {
+    "id": "22",
+    "title": "Space Oddity",
+    "type": "song",
+    "creator": "David Bowie",
+    "themes": [
+      "alienation",
+      "exploration",
+      "isolation",
+      "technology"
+    ],
+    "mood": [
+      "psychedelic",
+      "eerie",
+      "detached",
+      "cinematic"
+    ],
+    "description": "A fictional narrative about Major Tom, an astronaut who launches into space and ultimately cuts ties with Earth, drifting into the void."
+  },
+  {
+    "id": "23",
+    "title": "Smells Like Teen Spirit",
+    "type": "song",
+    "creator": "Nirvana",
+    "themes": [
+      "teenage apathy",
+      "rebellion",
+      "angst",
+      "disillusionment"
+    ],
+    "mood": [
+      "aggressive",
+      "raw",
+      "grunge",
+      "explosive"
+    ],
+    "description": "An energetic grunge anthem capturing the frustration and apathy of a generation, driven by loud guitars and nonsensical yet evocative lyrics."
+  },
+  {
+    "id": "24",
+    "title": "A Change Is Gonna Come",
+    "type": "song",
+    "creator": "Sam Cooke",
+    "themes": [
+      "civil rights",
+      "struggle",
+      "hope",
+      "perseverance"
+    ],
+    "mood": [
+      "soulful",
+      "triumphant",
+      "sorrowful",
+      "soaring"
+    ],
+    "description": "A sweeping, orchestral soul ballad that reflects on the hardships faced by Black Americans while maintaining a steadfast belief in future equality."
+  },
+  {
+    "id": "25",
+    "title": "Hallelujah",
+    "type": "song",
+    "creator": "Leonard Cohen",
+    "themes": [
+      "faith",
+      "brokenness",
+      "love",
+      "regret"
+    ],
+    "mood": [
+      "spiritual",
+      "mournful",
+      "hymnal",
+      "intimate"
+    ],
+    "description": "A complex meditation on love, sexuality, and spirituality, blending biblical references with themes of human frailty."
+  },
+  {
+    "id": "26",
+    "title": "Bohemian Rhapsody",
+    "type": "song",
+    "creator": "Queen",
+    "themes": [
+      "confession",
+      "fatalism",
+      "inner turmoil",
+      "nihilism"
+    ],
+    "mood": [
+      "theatrical",
+      "operatic",
+      "chaotic",
+      "grandiose"
+    ],
+    "description": "A sprawling, unconventional rock suite that lacks a chorus and cycles through balladry, opera, and hard rock as the narrator confesses a murder."
+  },
+  {
+    "id": "27",
+    "title": "Creep",
+    "type": "song",
+    "creator": "Radiohead",
+    "themes": [
+      "self-loathing",
+      "inadequacy",
+      "obsession",
+      "unrequited love"
+    ],
+    "mood": [
+      "angsty",
+      "vulnerable",
+      "grungy",
+      "depressed"
+    ],
+    "description": "An alternative rock track detailing a man's intense feelings of insecurity and lack of self-worth as he observes a beautiful woman."
+  },
+  {
+    "id": "28",
+    "title": "What's Going On",
+    "type": "song",
+    "creator": "Marvin Gaye",
+    "themes": [
+      "anti-war",
+      "police brutality",
+      "peace",
+      "social injustice"
+    ],
+    "mood": [
+      "smooth",
+      "pleading",
+      "groovy",
+      "reflective"
+    ],
+    "description": "A soulful protest song questioning the state of the world, focusing on the Vietnam War and unrest in American cities."
+  },
+  {
+    "id": "29",
+    "title": "Jolene",
+    "type": "song",
+    "creator": "Dolly Parton",
+    "themes": [
+      "jealousy",
+      "insecurity",
+      "pleading",
+      "desperation"
+    ],
+    "mood": [
+      "frantic",
+      "urgent",
+      "vulnerable",
+      "country"
+    ],
+    "description": "A fast-paced country song where the narrator begs a strikingly beautiful woman not to steal her lover."
+  },
+  {
+    "id": "30",
+    "title": "Purple Rain",
+    "type": "song",
+    "creator": "Prince",
+    "themes": [
+      "forgiveness",
+      "apology",
+      "apocalypse",
+      "renewal"
+    ],
+    "mood": [
+      "cathartic",
+      "epic",
+      "passionate",
+      "sorrowful"
+    ],
+    "description": "A soaring rock ballad blending gospel and R&B elements, culminating in a legendary guitar solo that serves as an emotional release."
+  },
+  {
+    "id": "31",
+    "title": "Ozymandias",
+    "type": "poem",
+    "creator": "Percy Bysshe Shelley",
+    "themes": [
+      "hubris",
+      "passage of time",
+      "impermanence",
+      "power"
+    ],
+    "mood": [
+      "ironic",
+      "desolate",
+      "solemn",
+      "reflective"
+    ],
+    "description": "A traveler describes the ruined statue of an arrogant, forgotten king lying half-buried in a vast, empty desert."
+  },
+  {
+    "id": "32",
+    "title": "Still I Rise",
+    "type": "poem",
+    "creator": "Maya Angelou",
+    "themes": [
+      "resilience",
+      "defiance",
+      "racism",
+      "self-confidence"
+    ],
+    "mood": [
+      "empowering",
+      "bold",
+      "joyous",
+      "triumphant"
+    ],
+    "description": "A powerful declaration of self-worth and resilience in the face of historical oppression, prejudice, and personal hardship."
+  },
+  {
+    "id": "33",
+    "title": "The Road Not Taken",
+    "type": "poem",
+    "creator": "Robert Frost",
+    "themes": [
+      "choices",
+      "fate",
+      "regret",
+      "individualism"
+    ],
+    "mood": [
+      "contemplative",
+      "wistful",
+      "quiet",
+      "ambiguous"
+    ],
+    "description": "A traveler in a yellow wood must choose between two diverging paths, meditating on how that single choice shaped his life."
+  },
+  {
+    "id": "34",
+    "title": "The Raven",
+    "type": "poem",
+    "creator": "Edgar Allan Poe",
+    "themes": [
+      "grief",
+      "madness",
+      "loss",
+      "the supernatural"
+    ],
+    "mood": [
+      "macabre",
+      "gloomy",
+      "frantic",
+      "ominous"
+    ],
+    "description": "A grieving man spirals into madness late at night when a mysterious talking bird visits his chamber."
+  },
+  {
+    "id": "35",
+    "title": "Do not go gentle into that good night",
+    "type": "poem",
+    "creator": "Dylan Thomas",
+    "themes": [
+      "mortality",
+      "defiance",
+      "aging",
+      "passion"
+    ],
+    "mood": [
+      "urgent",
+      "fierce",
+      "passionate",
+      "desperate"
+    ],
+    "description": "A villanelle urging the dying, specifically the speaker's father, to fiercely resist the approaching darkness of death."
+  },
+  {
+    "id": "36",
+    "title": "Hope is the thing with feathers",
+    "type": "poem",
+    "creator": "Emily Dickinson",
+    "themes": [
+      "hope",
+      "perseverance",
+      "endurance",
+      "comfort"
+    ],
+    "mood": [
+      "uplifting",
+      "gentle",
+      "optimistic",
+      "resilient"
+    ],
+    "description": "An extended metaphor that personifies hope as a tireless bird that sings in the human soul, even during the harshest storms."
+  },
+  {
+    "id": "37",
+    "title": "Harlem",
+    "type": "poem",
+    "creator": "Langston Hughes",
+    "themes": [
+      "deferred dreams",
+      "frustration",
+      "oppression",
+      "racial injustice"
+    ],
+    "mood": [
+      "tense",
+      "provocative",
+      "brooding",
+      "urgent"
+    ],
+    "description": "A short, sharp exploration of what happens to ambitions and aspirations when they are constantly delayed or denied by society."
+  },
+  {
+    "id": "38",
+    "title": "Invictus",
+    "type": "poem",
+    "creator": "William Ernest Henley",
+    "themes": [
+      "stoicism",
+      "self-mastery",
+      "courage",
+      "adversity"
+    ],
+    "mood": [
+      "unyielding",
+      "resolute",
+      "defiant",
+      "grim"
+    ],
+    "description": "A brief Victorian poem expressing a firm resolve to remain unconquered and in control of one's fate, regardless of life's punishing circumstances."
+  },
+  {
+    "id": "39",
+    "title": "Daffodils",
+    "type": "poem",
+    "creator": "William Wordsworth",
+    "themes": [
+      "nature",
+      "memory",
+      "joy",
+      "imagination"
+    ],
+    "mood": [
+      "serene",
+      "blissful",
+      "tranquil",
+      "vivid"
+    ],
+    "description": "A romantic poem detailing the lingering emotional joy the speaker finds when recalling a massive, dancing field of yellow flowers."
+  },
+  {
+    "id": "40",
+    "title": "Sonnet 18",
+    "type": "poem",
+    "creator": "William Shakespeare",
+    "themes": [
+      "immortality",
+      "art",
+      "beauty",
+      "love"
+    ],
+    "mood": [
+      "romantic",
+      "confident",
+      "affectionate",
+      "timeless"
+    ],
+    "description": "The speaker compares his beloved to a summer's day, ultimately arguing that the beloved's beauty will live forever through the written lines of the poem itself."
+  }
+]
